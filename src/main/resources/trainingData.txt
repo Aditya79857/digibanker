@@ -1,0 +1,143 @@
+account How can I open a new bank account?
+account What do I need to provide to open a bank account?
+balance How can I check my account balance?
+transfer How do I transfer money between accounts?
+account Can I set up direct deposit for my paycheck?
+account How do I report a lost or stolen debit card?
+account What should I do if I forget my online banking password?
+loan How can I apply for a loan?
+account What are your current interest rates for savings accounts?
+account How do I close my bank account?
+account Can I update my personal information online?
+account What is the process to dispute a transaction?
+account How can I order a new checkbook?
+account What are your fees for overdraft protection?
+credit card How can I increase my credit limit?
+credit card How do I activate my new credit card?
+account Can I schedule recurring payments?
+account What is your bank EEs policy on foreign transactions?
+account How can I request a bank statement?
+account Do you offer financial planning services?
+account What should I do if I suspect fraudulent activity on my account?
+account How can I set up alerts for my account transactions?
+account What is the maximum amount I can withdraw from an ATM?
+account Can I use my debit card internationally?
+loan How can I check the status of my loan application?
+account What are your branch hours?
+account How do I set up account alerts?
+account What should I do if my account is frozen?
+account Can I view my account history online?
+loan How can I get a loan for a new car?
+account Do you offer mobile check deposit?
+account How do I stop payment on a check?
+account What is your policy on account minimum balances?
+account How can I add an authorized user to my account?
+account How do I set up online banking?
+account Can I link multiple accounts for easier management?
+account How do I update my account preferences?
+credit card Can I get a temporary credit limit increase?
+account How do I check if my application is approved?
+account How can I change my PIN?
+account Do you offer investment services?
+account How can I request a stop payment on a check?
+account What are your options for retirement accounts?
+account Can I get assistance with budgeting?
+account How can I enroll in e-statements?
+account What should I do if I receive a suspicious email claiming to be from the bank?
+credit card How can I get a copy of my credit report?
+account Do you offer student accounts?
+account How do I change my contact information?
+account Can I set up alerts for unusual account activity?
+transfer What is your policy on wire transfers?
+account How can I cancel a scheduled payment?
+account What should I do if I suspect my account has been compromised?
+loan Can I get a loan for home improvement?
+account How can I request a change in my account type?
+account How do I access my account statements online?
+account What are your policies on account overdraft?
+account How can I get help with online banking issues?
+account Do you offer business banking services?
+account How can I find the nearest branch or ATM?
+account Can I access my account through a mobile app?
+transfer What are your fees for international wire transfers?
+account How do I change my account password?
+account Can I add a joint account holder?
+loan How can I get a loan statement?
+account Do you offer personal finance advice?
+account How do I activate a new debit card?
+account Can I set up account notifications?
+credit card How do I apply for a credit card?
+account What are the benefits of having a premium account?
+account How can I update my email address?
+account Can I get assistance with financial planning?
+loan What is the process for applying for a mortgage?
+account How do I set up auto-pay for my bills?
+account What should I do if I receive an unexpected charge on my account?
+account How can I verify my account information?
+account Do you offer retirement planning services?
+credit card How do I check my credit score?
+account What are your policies on account closure fees?
+transfer Can I transfer money internationally?
+account How can I get a replacement for a damaged card?
+loan Do you offer student loan services? 
+credit card How do I dispute a charge on my credit card?
+account What is your policy on account inactivity fees?
+account Can I link my accounts for easier access?
+account How do I set up a new savings account?
+account How can I change my account type?
+account Can I get a financial advisor appointment?
+account What should I do if I receive a suspicious call claiming to be from the bank?
+credit card How can I request a credit increase on my card?
+loan Can I get a loan for home renovation?
+account What are the benefits of having a checking account?
+account How do I update my mailing address?
+account Do you offer travel insurance?
+account How can I get help with financial emergencies?
+account Can I view my account activity history?
+credit card How do I activate my new credit card?
+loan Can I get a loan for debt consolidation?
+account What is your policy on returned checks?
+transfer How do I set up an automatic transfer between accounts?
+account Can I access my account through a web browser?
+account How can I request a temporary increase in my withdrawal limit?
+account Do you offer account protection services?
+account How do I access my tax documents?
+account Can I get help with budgeting and financial planning?
+account How do I change my account settings?
+loan Can I get a loan for a business? 
+account What are your procedures for account reconciliation?
+loan How can I get help with my mortgage application?
+account What should I do if I notice an unauthorized transaction?
+credit card Can I get a credit report through your bank?
+loan How do I apply for a personal loan?
+account Can I link my bank account to my mobile wallet?
+account What are your fees for account maintenance?
+account How can I request a new debit card?
+account Do you offer insurance products?
+account How do I manage my account alerts?
+transfer Can I set up a recurring transfer between my accounts?
+account What are your policies on account minimum balances?
+loan How can I apply for a car loan?
+account Can I get help with tax filing?
+account How do I set up a joint account?
+account Can I get a temporary overdraft limit increase?
+account How do I close my account?
+account Can I get a copy of my account contract?
+account How can I get financial advice for retirement planning?
+account What should I do if I forget my online banking password?
+account Do you offer investment services?
+account What are your procedures for reporting lost or stolen cards?
+account How can I access my account statements?
+account Can I get help with student budgeting?
+loan How do I apply for a personal line of credit?
+account Can I get a copy of my account history?
+account What are your procedures for handling fraudulent transactions?
+account How do I set up a new direct deposit?
+account Can I access my account through a phone call?
+account How can I manage my account settings?
+account Do you offer financial literacy resources?
+account What is your policy on account inactivity fees?
+credit card How do I apply for a business credit card?
+account Can I get help with understanding my account statement?
+loan What should I do if I have a question about my loan?
+account What are your policies on account inactivity fees?
